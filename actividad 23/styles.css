@@ -1,0 +1,42 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+p, h1, h2{
+text-align: center;
+margin: 30px;
+}
+
+h1{
+    color: red;
+}
+
+
+
+section{
+    margin-top: 5vw;
+    flex-wrap: wrap;
+    display: flex;
+}
+
+img{
+    width: 20vw;
+    height: 20vw;
+    filter: blur(20px);
+}
+
+img:hover{
+    filter: blur(0px);
+}
+
+article{
+    margin: auto;
+}
+
+footer{
+    margin: 30px;
+    color: red;
+}
